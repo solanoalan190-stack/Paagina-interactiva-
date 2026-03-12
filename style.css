@@ -1,0 +1,33 @@
+body{
+    text-align: center;
+    font-family: Arial;
+    background-color: lightblue;
+}
+
+h1{
+    color: darkblue;
+}
+
+p{
+  text-align: center;
+  font-family: cursive;
+}
+
+img{
+    width:300px;
+    cursor:pointer;
+    animation:mover 5s infinite alternate;
+    border-radius: 20px;
+}
+
+@keyframes mover{
+
+    from{
+        transform:translateX(-20px);
+    }
+
+    to{
+        transform:translateX(20px);
+    }
+
+}
